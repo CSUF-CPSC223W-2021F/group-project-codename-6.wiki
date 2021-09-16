@@ -4,7 +4,7 @@ Authors:
 1. Developer 1 name (developer1@csu.fullerton.edu)
 2. Developer 2 name (developer2@csu.fullerton.edu)
 3. Developer 3 name (developer3@csu.fullerton.edu)
-4. Developer 4 name (developer4@csu.fullerton.edu)
+4. Amritpaul Sidhu (asidhu2001@csu.fullerton.edu)
 
 ## Overview
 ### Summary
@@ -41,7 +41,7 @@ Describe the changes made to your code since the last check-in. List any issues 
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
 
-#### Developer 4 name:
+#### Amritpaul Sidhu:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
 
 #### Todo list:
