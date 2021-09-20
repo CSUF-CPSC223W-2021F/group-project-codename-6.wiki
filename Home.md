@@ -8,16 +8,22 @@ Authors:
 
 ## Overview
 ### Summary
-Provide a 1-3 sentence description of the project here.
+An application that finds the cheapest gas station near-by. 
 
 ### Platforms
-Describe the platform you intend your app to run on. By default, we expect it to run on an iOS device.
+The platform we plan on deploying is iOS.
 
 ## Background and motivation
-Discuss any background or motivation for the project. For example, what problem do you see and how does your application attempt to address it.
+As the local gas station prices getting expensive, we trying to make it so people find the cheapest one and making it easier for them to save money.
 
 ## Features
 Provide a list of your application’s features and which team member is responsible for that feature. You should have at least the same number of features as team members, but you can have more. I will not look for the implementation of other features so you can list them for future reference.
+
+-Finding the user's location
+-Finding direction to go to the nearest cheapest gas station
+-Displaying gas prices
+-Allowing user to input gas station prices
+-Implement user favorite gas station
 
 Describe the purpose of each feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
 
