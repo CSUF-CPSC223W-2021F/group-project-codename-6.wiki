@@ -30,28 +30,26 @@ Describe the purpose of each feature to help the reader imagine how this feature
 ## Progress
 ### Check-in 1
 #### Anthony Ngon:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
+Made the structrure for the feature Finding direction to go to the nearest cheapest gas station
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+1. Finding direction to go to the nearest cheapest gas station
 
-#### Developer 2 name:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+#### Nebil Gokdemir:
+Made the structrure for the feature Displaying gas prices
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+1. Displaying gas prices
 
 #### Ben Martinez:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+Made the structrure for the feature Allowing user to input gas station prices
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
-
-#### Amritpaul Sidhu:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+1. Allowing user to input gas station prices#### Amritpaul Sidhu:
+Made the structrure for the feature Finding the user's location
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+1. Finding the user's location
 
 ### Check-in 2:
 Follow the same format as Check-in 1.
