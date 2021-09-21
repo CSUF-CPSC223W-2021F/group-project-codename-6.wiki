@@ -30,23 +30,25 @@ Describe the purpose of each feature to help the reader imagine how this feature
 ## Progress
 ### Check-in 1
 #### Anthony Ngon:
-Made the structrure for the feature Finding direction to go to the nearest cheapest gas station
+Made the structure for the feature Finding direction to go to the nearest cheapest gas station
 
 #### Todo list:
 1. Finding direction to go to the nearest cheapest gas station
 
 #### Nebil Gokdemir:
-Made the structrure for the feature Displaying gas prices
+Made the structure for the feature Displaying gas prices
 
 #### Todo list:
 1. Displaying gas prices
 
 #### Ben Martinez:
-Made the structrure for the feature Allowing user to input gas station prices
+Made the structure for the feature Allowing user to input gas station prices
 
 #### Todo list:
-1. Allowing user to input gas station prices#### Amritpaul Sidhu:
-Made the structrure for the feature Finding the user's location
+1. Allowing user to input gas station prices
+
+#### Amritpaul Sidhu:
+Made the structure for the feature Finding the user's location
 
 #### Todo list:
 1. Finding the user's location
