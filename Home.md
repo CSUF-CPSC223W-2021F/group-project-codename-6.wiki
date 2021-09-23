@@ -41,19 +41,19 @@ Made the structure for the feature **Finding direction to go to the nearest chea
 1. Finding direction to go to the nearest cheapest gas station
 
 #### Nebil Gokdemir:
-Made the structure for the feature Displaying gas prices
+Made the structure for the feature **Displaying gas prices**
 
 #### Todo list:
 1. Displaying gas prices
 
 #### Ben Martinez:
-Made the structure for the feature Allowing user to input gas station prices
+Made the structure for the feature **Allowing user to input gas station prices**
 
 #### Todo list:
 1. Allowing user to input gas station prices
 
 #### Amritpaul Sidhu:
-Made the structure for the feature Finding the user's location
+Made the structure for the feature **Finding the user's location**
 
 #### Todo list:
 1. Finding the user's location
