@@ -25,7 +25,7 @@ c. Displaying gas prices\
 d. Allowing user to input gas station prices\
 e. Implement user favorite gas station
 
-Describe the purpose of each feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.\
+Describe the purpose of each feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
 
 a. In order for the application to find the nearest gas station, it has to know where the location of the user is before suggesting any.\
 b. It will provide a route to from the user current location to the gas station.\
