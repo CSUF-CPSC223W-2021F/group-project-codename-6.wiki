@@ -23,13 +23,13 @@ a. Finding the user's location\
 b. Finding direction to go to the nearest cheapest gas station\
 c. Displaying gas prices\
 d. Allowing user to input gas station prices\
-e. Implement user favorite gas station\
+e. Implement user favorite gas station
 
 Describe the purpose of each feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
-a. In order for the application to find the nearest gas station, it has to know where the location of the user is before suggesting any.
-b. It will provide a route to from the user current location to the gas station.
-c. Once an user picked the desired gas station, it will show the current price for regular, mid-grade, and premium pulled from the database.
-d. The gas prices are always changing, so having a user entering the gas prices make it so prices are up-to-date.
+a. In order for the application to find the nearest gas station, it has to know where the location of the user is before suggesting any.\
+b. It will provide a route to from the user current location to the gas station.\
+c. Once an user picked the desired gas station, it will show the current price for regular, mid-grade, and premium pulled from the database.\
+d. The gas prices are always changing, so having a user entering the gas prices make it so prices are up-to-date.\
 e. If the gas station was a good experience, user can go back their gas station.
 
 ## Progress
