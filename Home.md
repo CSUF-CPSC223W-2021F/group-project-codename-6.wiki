@@ -14,23 +14,28 @@ An application that finds the cheapest gas station near-by.
 The platform we plan on deploying is iOS.
 
 ## Background and motivation
-As the local gas station prices getting expensive, we trying to make it so people find the cheapest one and making it easier for them to save money.
+As the local gas station prices getting expensive, we trying to make it so people can find the cheapest one and making it easier for them to save money.
 
 ## Features
 Provide a list of your application’s features and which team member is responsible for that feature. You should have at least the same number of features as team members, but you can have more. I will not look for the implementation of other features so you can list them for future reference.
 
--Finding the user's location
--Finding direction to go to the nearest cheapest gas station
--Displaying gas prices
--Allowing user to input gas station prices
--Implement user favorite gas station
+a. Finding the user's location
+b. Finding direction to go to the nearest cheapest gas station
+c. Displaying gas prices
+d. Allowing user to input gas station prices
+e. Implement user favorite gas station
 
 Describe the purpose of each feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
+a. In order for the application to find the nearest gas station, it has to know where the location of the user is before suggesting any.
+b. It will provide a route to from the user current location to the gas station.
+c. Once an user picked the desired gas station, it will show the current price for regular, mid-grade, and premium pulled from the database.
+d. The gas prices are always changing, so having a user entering the gas prices make it so prices are up-to-date.
+e. If the gas station was a good experience, user can go back their gas station.
 
 ## Progress
 ### Check-in 1
 #### Anthony Ngon:
-Made the structure for the feature Finding direction to go to the nearest cheapest gas station
+Made the structure for the feature **Finding direction to go to the nearest cheapest gas station**
 
 #### Todo list:
 1. Finding direction to go to the nearest cheapest gas station
