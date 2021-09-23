@@ -17,7 +17,7 @@ The platform we plan on deploying is iOS.
 As the local gas station prices getting expensive, we trying to make it so people can find the cheapest one and making it easier for them to save money.
 
 ## Features
-Provide a list of your application’s features and which team member is responsible for that feature. You should have at least the same number of features as team members, but you can have more. I will not look for the implementation of other features so you can list them for future reference.
+Provide a list of your application’s features and which team member is responsible for that feature. You should have at least the same number of features as team members, but you can have more. I will not look for the implementation of other features so you can list them for future reference.\
 
 a. Finding the user's location\
 b. Finding direction to go to the nearest cheapest gas station\
