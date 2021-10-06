@@ -57,6 +57,32 @@ Made the structure for the feature **Finding the user's location**
 1. Finding the user's location
 
 ### Check-in 2:
-Follow the same format as Check-in 1.
+#### Anthony Ngon:
+Finish making the unit test for the feature **Finding direction to go to the nearest cheapest gas station**
+
+#### Todo list:
+1. Finding direction to go to the nearest cheapest gas station
+2. Create additional unit tests
+
+#### Nebil Gokdemir:
+Finish making the unit test for the feature for the feature **Displaying gas prices**
+
+#### Todo list:
+1. Displaying gas prices
+2. Create additional unit tests
+
+#### Ben Martinez:
+Finish making the unit test for the feature **Allowing user to input gas station prices**
+
+#### Todo list:
+1. Allowing user to input gas station prices
+2. Create additional unit tests
+
+#### Amritpaul Sidhu:
+Finish making the unit test for the feature **Finding the user's location**
+
+#### Todo list:
+1. Finding the user's location
+2. Create additional unit tests
 
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
