@@ -55,7 +55,7 @@ Made the structure for the feature **Finding the user's location**
 
 #### Todo list:
 1. Finding the user's location
-
+--------------------------------------------------------------------------------------
 ### Check-in 2:
 #### Anthony Ngon:
 Finish making the unit test for the feature **Finding direction to go to the nearest cheapest gas station**
