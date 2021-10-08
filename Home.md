@@ -58,28 +58,28 @@ Made the structure for the feature **Finding the user's location**
 --------------------------------------------------------------------------------------
 ### Check-in 2:
 #### Anthony Ngon:
-Finish making the unit test for the feature **Finding direction to go to the nearest cheapest gas station**
+Finish making the unit test and view for the feature **Finding direction to go to the nearest cheapest gas station**
 
 #### Todo list:
 1. Finding direction to go to the nearest cheapest gas station
 2. Create additional unit tests
 
 #### Nebil Gokdemir:
-Finish making the unit test for the feature for the feature **Displaying gas prices**
+Finish making the unit test and view for the feature for the feature **Displaying gas prices**
 
 #### Todo list:
 1. Displaying gas prices
 2. Create additional unit tests
 
 #### Ben Martinez:
-Finish making the unit test for the feature **Allowing user to input gas station prices**
+Finish making the unit test and view for the feature **Allowing user to input gas station prices**
 
 #### Todo list:
 1. Allowing user to input gas station prices
 2. Create additional unit tests
 
 #### Amritpaul Sidhu:
-Finish making the unit test for the feature **Finding the user's location**
+Finish making the unit test and view for the feature **Finding the user's location**
 
 #### Todo list:
 1. Finding the user's location
