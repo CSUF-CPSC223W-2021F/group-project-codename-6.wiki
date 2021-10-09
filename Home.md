@@ -115,4 +115,5 @@ Finish making the unit test and view for the feature **Finding the user's locati
 #### Todo list:
 1. Finding the user's location
 2. Create additional unit tests
+
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
