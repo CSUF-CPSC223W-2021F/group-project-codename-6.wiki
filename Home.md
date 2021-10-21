@@ -89,25 +89,25 @@ Finish making the unit test and view for the feature **Finding the user's locati
 ### Check-in 3:
 ![alt text](https://cdn.discordapp.com/attachments/880619380357083146/896189128650137650/Gas_Station_Swift_App.drawio.png)
 #### Anthony Ngon:
-Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to how the application will turn out in the final iteration
+Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to show how the application will turn out in the final iteration.
 
 #### Todo list:
 1. Finding direction to go to the nearest cheapest gas station
 
 #### Nebil Gokdemir:
-Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to how the application will turn out in the final iteration
+Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to show how the application will turn out in the final iteration.
 
 #### Todo list:
 1. Displaying gas prices
 
 #### Ben Martinez:
-Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to how the application will turn out in the final iteration
+Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to show how the application will turn out in the final iteration.
 
 #### Todo list:
 1. Allowing user to input gas station prices
 
 #### Amritpaul Sidhu:
-Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to how the application will turn out in the final iteration
+Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to show how the application will turn out in the final iteration.
 
 #### Todo list:
 1. Finding the user's location
