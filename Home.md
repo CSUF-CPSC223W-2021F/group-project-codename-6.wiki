@@ -129,7 +129,7 @@ Made more unit test for the new structure and use the structure to show informat
 2. we add sign-in and Register UIViewContoller. For next upcoming weeks, I and Anthony will work on the price of the Gas Station
 
 #### Ben Martinez:
-Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to show how the application will turn out in the final iteration.
+Was not able to work diligently on the project for this checkup due to other classes and time constraints.
 
 #### Todo list:
 1. Allowing user to input gas station prices
