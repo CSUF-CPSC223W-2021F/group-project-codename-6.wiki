@@ -116,7 +116,7 @@ Made more unit test for the new structure and use the structure to show informat
 ### Check-in 4:
 #### Anthony Ngon:
 Made a unit test for the method checkValid that was made for the structure Direction \
-Created a new way for the app to search for gas station by using MKLocalSearch which allow us to find gas station nearby without having us hard code the location \
+Created a new way for the app to search for gas station by using MKLocalSearch which allow us to find gas station nearby without having us hard code the location
 
 #### Todo list:
 1. Reconfigure the nearest/cheapest button so that it works with MKLocalSearch.
