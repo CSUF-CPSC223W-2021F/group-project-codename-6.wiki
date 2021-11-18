@@ -122,7 +122,8 @@ Created a new way for the app to search for gas station by using MKLocalSearch w
 1. Reconfigure the nearest/cheapest button so that it works with MKLocalSearch.
 
 #### Nebil Gokdemir:
-Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to show how the application will turn out in the final iteration.
+Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, an example diagram as to show how the application will turn out in the final iteration. 
+#### we add sign in and Register UIViewContoller. For next week, I and Anthony will work on the price of the Gas Station
 
 #### Todo list:
 1. Displaying gas prices
