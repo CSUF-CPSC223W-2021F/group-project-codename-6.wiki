@@ -112,4 +112,32 @@ Made more unit test for the new structure and use the structure to show informat
 #### Todo list:
 1. Finding the user's location
 
+--------------------------------------------------------------------------------------
+### Check-in 4:
+![alt text](https://cdn.discordapp.com/attachments/880619380357083146/896189128650137650/Gas_Station_Swift_App.drawio.png)
+#### Anthony Ngon:
+Made a unit test for the method checkValid that was made for the structure Direction
+Created a new way for the app to search for gas station by using MKLocalSearch which allow us to find gas station nearby without having us hard code the location
+
+#### Todo list:
+1. Reconfigure the nearest/cheapest button so that it works with MKLocalSearch.
+
+#### Nebil Gokdemir:
+Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to show how the application will turn out in the final iteration.
+
+#### Todo list:
+1. Displaying gas prices
+
+#### Ben Martinez:
+Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to show how the application will turn out in the final iteration.
+
+#### Todo list:
+1. Allowing user to input gas station prices
+
+#### Amritpaul Sidhu:
+Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to show how the application will turn out in the final iteration.
+
+#### Todo list:
+1. Finding the user's location
+
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
