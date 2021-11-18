@@ -114,7 +114,6 @@ Made more unit test for the new structure and use the structure to show informat
 
 --------------------------------------------------------------------------------------
 ### Check-in 4:
-![alt text](https://cdn.discordapp.com/attachments/880619380357083146/896189128650137650/Gas_Station_Swift_App.drawio.png)
 #### Anthony Ngon:
 Made a unit test for the method checkValid that was made for the structure Direction
 Created a new way for the app to search for gas station by using MKLocalSearch which allow us to find gas station nearby without having us hard code the location
