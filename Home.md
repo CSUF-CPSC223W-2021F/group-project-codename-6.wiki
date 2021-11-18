@@ -134,9 +134,10 @@ Made more unit test for the new structure and use the structure to show informat
 1. Allowing user to input gas station prices
 
 #### Amritpaul Sidhu:
-Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, a example diagram as to show how the application will turn out in the final iteration.
+I did not work very much on the project this past month due to my other classes and personal matters, but I do take full responsibility for not providing to the team as I was unable to attend any of the last 2 group meetings.
 
 #### Todo list:
-1. Finding the user's location
+1. update user profile with an edit profile feature.
+2. take information from the login screen and insert it into the specified sections of the user profile.
 
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
