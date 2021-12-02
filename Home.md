@@ -144,7 +144,7 @@ I did not work very much on the project this past month due to my other classes 
 --------------------------------------------------------------------------------------
 ### Check-in 5:
 #### Anthony Ngon:
-Created an button for user to look at the route. This will allow them to see step-by-step what street they have to enter. \
+Created an button for user to look at the route. This will allow them to see step-by-step what street they have to enter. 
 
 #### Todo list:
 1. Reconfigure the nearest/cheapest button so that it works with MKLocalSearch.
