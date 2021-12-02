@@ -141,4 +141,31 @@ I did not work very much on the project this past month due to my other classes 
 1. update user profile with an edit profile feature.
 2. take information from the login screen and insert it into the specified sections of the user profile.
 
+--------------------------------------------------------------------------------------
+### Check-in 5:
+#### Anthony Ngon:
+Created an button for user to look at the route. This will allow them to see step-by-step what street they have to enter. \
+
+#### Todo list:
+1. Reconfigure the nearest/cheapest button so that it works with MKLocalSearch.
+
+#### Nebil Gokdemir:
+Made more unit test for the new structure and use the structure to show information on the view. Created with the other group members, an example diagram as to show how the application will turn out in the final iteration. 
+
+#### Todo list:
+1. Displaying gas prices
+2. we add sign-in and Register UIViewContoller. For next upcoming weeks, I and Anthony will work on the price of the Gas Station
+
+#### Ben Martinez:
+Was not able to work diligently on the project for this checkup due to other classes and time constraints.
+
+#### Todo list:
+1. Allowing user to input gas station prices
+
+#### Amritpaul Sidhu:
+I did not work very much on the project this past month due to my other classes and personal matters, but I do take full responsibility for not providing to the team as I was unable to attend any of the last 2 group meetings.
+
+#### Todo list:
+1. update user profile with an edit profile feature.
+2. take information from the login screen and insert it into the specified sections of the user profile.
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
