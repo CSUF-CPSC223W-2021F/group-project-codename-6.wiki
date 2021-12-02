@@ -167,4 +167,5 @@ created an edit profile feature/view, however, it still needs some tuning so whe
 
 #### Todo list:
 1. take information from the login screen and insert it into the specified sections of the user profile.
+
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
