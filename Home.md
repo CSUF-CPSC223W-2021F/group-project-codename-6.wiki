@@ -163,9 +163,8 @@ Was not able to work diligently on the project for this checkup due to other cla
 1. Allowing user to input gas station prices
 
 #### Amritpaul Sidhu:
-I did not work very much on the project this past month due to my other classes and personal matters, but I do take full responsibility for not providing to the team as I was unable to attend any of the last 2 group meetings.
+created an edit profile feature/view, however, it still needs some tuning so where data from this view can be saved in a plist. 
 
 #### Todo list:
-1. update user profile with an edit profile feature.
-2. take information from the login screen and insert it into the specified sections of the user profile.
+1. take information from the login screen and insert it into the specified sections of the user profile.
 *Design document template is based on [Chromium’s Design document template.](https://docs.google.com/document/d/14YBYKgk-uSfjfwpKFlp_omgUq5hwMVazy_M965s_1KA/edit)*
